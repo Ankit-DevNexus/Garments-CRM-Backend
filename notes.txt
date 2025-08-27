@@ -1,0 +1,27 @@
+GARMENTS CRM/
+│
+├── company_databases/             # Each company DB will be stored here (*.db files)
+│
+├── config/
+│   ├── masterDb.js                 # Master DB connection (users + companies)
+│   ├── companyDb.js                # Function to connect to a company DB
+│
+├── controllers/
+│   ├── userController.js
+│   ├── companyController.js
+│
+├── models/
+│   ├── userModel.js
+│   ├── companyModel.js
+│
+├── Routes/
+│   ├── userRoutes.js
+│   ├── companyRoutes.js
+│
+├── schema/
+│   ├── companySchema.sql           # Initial schema for each new company DB
+│   ├── masterSchema.sql            # Tables for master.db
+│
+├── .env
+├── app.js
+├── package.json
